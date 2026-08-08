@@ -1,3 +1,5 @@
+##> Note: GitHub may not preview the CSV directly because the file exceeds GitHub's 512 KB CSV rendering limit. The dataset is included in the repository and can be downloaded normally.
+
 # Customer Churn Prediction
 
 ## CodSoft Machine Learning Internship - Task 3
